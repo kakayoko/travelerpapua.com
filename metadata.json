@@ -1,0 +1,6 @@
+{
+  "name": "travelerspapua.com - Jelajah & Tour Kota Sorong",
+  "description": "Platform resmi tour travel & pemandu lokal Kota Sorong, Papua Barat Daya. Paket Open Trip Raja Ampat, Sorong Kepulauan / Hopping Island, City Tour, dan Fun Fishing / Mancing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
